@@ -1,0 +1,7 @@
+print (" caluculater abdo ")
+a = float (input("write the frist number"))
+b = float ( input(" write the second number "))
+print (" add :", a + b)
+print ("ناقص :", a - b)
+print (" ضرب :", a * b)
+print (" قسمة :", a / b)
